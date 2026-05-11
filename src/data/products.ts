@@ -120,6 +120,7 @@ export const products: Product[] = [
     features: ["Waterproof membrane", "Merino wool lining", "Vibram outsole", "Padded collar"],
     materials: "Upper: Merino wool with waterproof membrane. Outsole: Vibram rubber.",
     care: "Clean with brush and mild soap. Reproof periodically.",
+    badge: "ai-pick",
     images: [
       "/images/products/product-14.jpg",
       "/images/products/product-4.jpg",
@@ -292,6 +293,7 @@ export const products: Product[] = [
     features: ["Cargo pockets with flap", "Tapered leg with elastic cuff", "Drawcord waist", "Heavyweight fabric"],
     materials: "70% Cotton, 25% recycled polyester, 5% elastane.",
     care: "Machine wash cold. Tumble dry low.",
+    badge: "ai-pick",
     images: [
       "/images/products/product-24.jpg",
       "/images/products/product-25.jpg",

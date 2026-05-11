@@ -27,7 +27,7 @@ export interface Product {
   features: string[];
   materials: string;
   care: string;
-  badge?: "new" | "new-color" | "bestseller" | "sale";
+  badge?: "new" | "new-color" | "bestseller" | "sale" | "ai-pick";
   images: string[];
   type: ShoeType;
   material: ShoeMaterial;

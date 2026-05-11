@@ -34,7 +34,13 @@ export function ProductCard({ product, className }: ProductCardProps) {
     ? "BESTSELLER"
     : product.badge === "sale"
     ? "SALE"
+    : product.badge === "ai-pick"
+    ? "AI PICK"
     : null;
+
+  const badgeClass = product.badge === "ai-pick"
+    ? "absolute top-3 left-3 text-[10px] font-medium uppercase tracking-wider bg-gradient-to-r from-violet-600 to-indigo-600 text-white px-2 py-1 z-10"
+    : "absolute top-3 left-3 text-[10px] font-medium uppercase tracking-wider bg-white/90 px-2 py-1 z-10";
 
   const imageSrc = firstColor.image;
   const showImage = hasRealImage(imageSrc);
@@ -49,7 +55,7 @@ export function ProductCard({ product, className }: ProductCardProps) {
             style={{ background: productGradient(firstColor.hex) }}
           >
             {badgeLabel && (
-              <span className="absolute top-3 left-3 text-[10px] font-medium uppercase tracking-wider bg-white/90 px-2 py-1 z-10">
+              <span className={badgeClass}>
                 {badgeLabel}
               </span>
             )}
